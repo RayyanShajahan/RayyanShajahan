@@ -34,7 +34,7 @@
 
 ### ✍️ Writing
 
-- [What 375,000 Trending YouTube Records Taught Me About Big Data Pipelines (and Data Leakage)](https://rayyanshajahan.github.io/2026/12/20/youtube-trending-big-data-pipeline.html): building a Hadoop + Spark pipeline, and catching a 100%-accuracy leak
+- [What 375,000 Trending YouTube Records Taught Me About Big Data Pipelines (and Data Leakage)](https://rayyanshajahan.github.io/2026/12/20/youtube-trending-big-data-pipeline.html): building a Hadoop + Spark pipeline, and catching a 100%-accuracy leak · also on [Medium](https://medium.com/@ra416491/what-375-000-trending-youtube-records-taught-me-about-big-data-pipelines-and-data-leakage-c783dbf4a274), [DEV](https://dev.to/truthsayer123/what-375000-trending-youtube-records-taught-me-about-big-data-pipelines-and-data-leakage-4h3f), [Hashnode](https://rayyanshajahan.hashnode.dev/what-375-000-trending-youtube-records-taught-me-about-big-data-pipelines-and-data-leakage) and [LinkedIn](https://www.linkedin.com/pulse/what-375000-trending-youtube-records-taught-me-big-data-rayyan-0p4te/)
 
 ---
 
