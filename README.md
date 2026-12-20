@@ -10,6 +10,10 @@
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
   <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL%20%2F%20MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/Luau-000080?style=flat-square&logo=roblox&logoColor=white" />
 </p>
@@ -21,6 +25,7 @@
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**bda-youtube-analytics**](https://github.com/RayyanShajahan/bda-youtube-analytics) | End-to-end Big Data pipeline — 375K YouTube records, Random Forest model at 94% accuracy, Power BI dashboard | Hadoop · Spark · PySpark · MLlib |
+| [**youtube-trending-sql-ml**](https://github.com/RayyanShajahan/youtube-trending-sql-ml) | Do titles matter? SQL window functions + gradient boosting show first-day engagement, not title style, predicts hits (ROC AUC 0.97, time-based split) | SQL · pandas · scikit-learn · Jupyter |
 | [**RapidAid**](https://github.com/RayyanShajahan/rapidaid) | Real-time emergency healthcare dashboard (alerts, ambulances, hospital maps) | React · TypeScript · Firebase · Capacitor |
 | [**Roblox Core Systems (Lite)**](https://github.com/RayyanShajahan/roblox-core-systems-lite) | Production-minded Luau modules for Roblox — safe DataStore layer + currency | Luau · Roblox |
 | [**Emergency App**](https://github.com/RayyanShajahan/emergency-app) | Mobile companion to RapidAid | React Native · Expo |
@@ -29,7 +34,7 @@
 
 ### 🛠️ What I work with
 
-- **Data / AI** — Python, Pandas, PySpark, Spark SQL, Hadoop/HDFS, scikit-learn, Matplotlib/Seaborn, Power BI
+- **Data / AI** — Python, Pandas, SQL (MySQL, SQLite), PySpark, Spark SQL, Hadoop/HDFS, scikit-learn, R, Jupyter, Matplotlib/Seaborn, Power BI
 - **Web** — React, TypeScript, Vite, Tailwind, Node, Firebase
 - **Mobile** — React Native / Expo, Capacitor
 - **Game dev** — Roblox / Luau (data persistence, economy & live-ops systems)
