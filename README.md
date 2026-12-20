@@ -32,6 +32,12 @@
 
 ---
 
+### ✍️ Writing
+
+- [What 375,000 Trending YouTube Records Taught Me About Big Data Pipelines (and Data Leakage)](https://rayyanshajahan.github.io/2026/12/20/youtube-trending-big-data-pipeline.html): building a Hadoop + Spark pipeline, and catching a 100%-accuracy leak
+
+---
+
 ### 🛠️ What I work with
 
 - **Data / AI** — Python, Pandas, SQL (MySQL, SQLite), PySpark, Spark SQL, Hadoop/HDFS, scikit-learn, R, Jupyter, Matplotlib/Seaborn, Power BI
@@ -54,6 +60,7 @@
 
 <p align="center">
   <a href="https://github.com/RayyanShajahan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://rayyanshajahan.github.io"><img src="https://img.shields.io/badge/Blog-1f6f5c?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>Always building something. Open to internships & collaborations.</i></p>
